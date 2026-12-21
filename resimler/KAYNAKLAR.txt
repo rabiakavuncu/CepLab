@@ -1,0 +1,95 @@
+CepLab - Cihaz fotoğraflarının kaynakları ve lisansları
+=======================================================
+Tüm fotoğraflar gerçek ürün fotoğraflarıdır ve serbest lisanslıdır.
+Lisans gereği raporda / sunumda kaynak gösterilmelidir (bu dosya yeterlidir).
+Fotoğraflar uygulamaya uysun diye kırpılıp 720x480 boyutuna getirilmiştir
+(yüksek DPI ekranlarda da net görünsün diye kartta gösterilen boyuttan büyüktür).
+
+arduino-uno.jpg        "Arduino Uno R3 development board" - Suyash Dwivedi
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC BY-SA 4.0
+arduino-mega.jpg       Arduino Mega 2560
+                       Kaynak : Arduino Documentation, github.com/arduino/docs-content
+                       Lisans : CC BY-SA 4.0
+esp32.jpg              ESP32-DevKitC
+                       Kaynak : Espressif, github.com/espressif/esp-dev-kits (dokümantasyon)
+                       Lisans : CC BY-SA 4.0
+raspberry-pi-4.jpg     Raspberry Pi 4 Model B
+                       Kaynak : Raspberry Pi Documentation, github.com/raspberrypi/documentation
+                       Lisans : CC BY-SA 4.0
+raspberry-pi-pico.jpg  Raspberry Pi Pico H
+                       Kaynak : Raspberry Pi Documentation, github.com/raspberrypi/documentation
+                       Lisans : CC BY-SA 4.0
+osiloskop.jpg          "RIGOL DS1054Z Digital Storage Oscilloscope" - Draconichiaro
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC BY-SA 4.0
+guc-kaynagi.jpg        "Bench power supply" - Derrick Parker
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC0 (kamu malı)
+sinyal-jeneratoru.jpg  "NoN DF1641A Function Generator" - Marcin Łukasz Kiejzik
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC BY-SA 4.0
+multimetre.jpg         "2017 Cyfrowy miernik uniwersalny" - Jacek Halicki
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC BY-SA 4.0
+lehim-istasyonu.jpg    "Hakko 936 soldering station complete" - Zuzu
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC BY-SA 3.0
+yazici-3d.jpg          "Prusa i3 3D Printer - Reprap - Completed" - John Abella
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC BY 2.0
+breadboard.jpg         "Electronics-White-Breadboard" - Evan-Amos
+                       Kaynak : Wikimedia Commons
+                       Lisans : Kamu malı (Public domain)
+pickit.jpg             "MPLAB PICkit 4 In-Circuit Debugger" - SparkFun Electronics
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC BY 2.0
+servo.jpg              "Tower Pro SG90 micro servo motor" - Suyash Dwivedi
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC BY-SA 4.0
+ultrasonik-sensor.jpg  "SparkFun HC-SR04 Ultrasonic-Sensor" - SparkFun
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC BY 2.0
+--- Sonradan eklenen ürünler ---
+arduino-nano.jpg       "Arduino nano isometr" - MakeMagazinDE
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC BY-SA 4.0
+nodemcu.jpg            "Wemos LoLin NodeMCU V3" - Raimond Spekking
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC BY-SA 4.0
+dht11.jpg              "Dht11" - Edwiyanto
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC BY-SA 4.0
+mpu6050.jpg            "GY-521 MPU-6050 Module 3 Axis Gyroscope + Accelerometer" - Nevit Dilmen
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC BY-SA 3.0
+rfid-rc522.jpg         "RFID-RC522 photo" - Giacomo Alessandroni
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC BY-SA 4.0
+lcd-16x2.jpg           "MELT 16x2 LCD alphanumeric display" - Retired electrician
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC0 (kamu malı)
+role-modulu.jpg        "SRD-05VDC-SL-C 5V one-channel relay module" - Suyash Dwivedi
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC BY-SA 4.0
+step-motor.jpg         "28BYJ-48 unipolar stepper motor with ULN2003 driver" - Kushagra Keshari
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC BY-SA 4.0
+lojik-analizor.jpg     "8-Channel" (USB logic analyzer) - SparkFun Electronics
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC BY 2.0
+sicak-hava.jpg         "Accta 301 Soldering Station" - YuriyTer
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC BY-SA 4.0
+stereo-mikroskop.jpg   "Dissecting Microscope" - Sarah Greenwood
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC BY-SA 4.0
+masa-multimetre.jpg    "Keithley 2100 6-and-a-half Digit Multimeter" - jonsowman
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC BY 2.0
+giris-lab.jpg          "HP 54602B Oscilloscope, HP E3630 DC Power Supply, HP 34401A Multimeter,
+                       HP 33120A Function Generator - School Photos PCC" - djhughman
+                       Kaynak : Wikimedia Commons
+                       Lisans : CC BY 2.0
+
+Lisans metinleri: https://creativecommons.org/licenses/
