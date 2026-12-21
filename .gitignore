@@ -1,0 +1,7 @@
+# Her bilgisayarın kendi MySQL bilgileri (şifre içerir, paylaşmayın)
+baglanti.properties
+bin/
+out/
+target/
+.idea/
+*.iml
