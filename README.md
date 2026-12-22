@@ -14,7 +14,7 @@ Laboratuvardaki cihazlar iki türe ayrılır:
 ![Akademisyen ana paneli](docs/ekranlar/10_ana_panel.png)
 ![Öğrenci kataloğu](docs/ekranlar/20_katalog.png)
 
-## Çalıştırma (Windows)
+## Çalıştırma   (Windows)
 
 Gerekenler: **Java 17+** ve çalışan bir **MySQL 8** sunucusu (Workbench ile kurulan yeterli).
 
